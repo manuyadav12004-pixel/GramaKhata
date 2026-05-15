@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Grama-Khata</string>
+    <string name="add_customer">Add Customer</string>
+    <string name="customer_name">Customer Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="credit">Credit</string>
+    <string name="payment">Payment</string>
+    <string name="amount">Amount</string>
+    <string name="note">Note</string>
+    <string name="daily_report">Daily Report</string>
+    <string name="share_report">Share Report</string>
+    <string name="total_due">Total Due</string>
+    <string name="customers_with_due">Customers with Due</string>
+    <string name="search_customers">Search customers...</string>
+</resources>

@@ -1,0 +1,34 @@
+R_DEF: Internal format may change without notice
+local
+color amber_secondary
+color black
+color green_primary
+color ic_launcher_background
+color purple_200
+color purple_500
+color purple_700
+color teal_200
+color teal_700
+color white
+drawable ic_launcher_foreground
+mipmap ic_launcher
+mipmap ic_launcher_round
+string add_customer
+string amount
+string app_name
+string cancel
+string credit
+string customer_name
+string customers_with_due
+string daily_report
+string note
+string payment
+string phone_number
+string save
+string search_customers
+string share_report
+string total_due
+style Theme.GramaKhata
+xml backup_rules
+xml data_extraction_rules
+xml file_paths

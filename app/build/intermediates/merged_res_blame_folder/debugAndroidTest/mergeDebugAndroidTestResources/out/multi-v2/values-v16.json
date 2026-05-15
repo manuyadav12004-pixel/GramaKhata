@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.gramakhata.app.test.app-mergeDebugAndroidTestResources-32:/values-v16/values-v16.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\nvssa\\.gradle\\caches\\9.0.0\\transforms\\9c02e17881eb7f45fe7bfdb70ffdba3c\\transformed\\core-1.12.0\\res\\values-v16\\values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "65",
+                        "endOffsets": "116"
+                    }
+                }
+            ]
+        }
+    ]
+}
